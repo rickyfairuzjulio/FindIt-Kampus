@@ -1,0 +1,8 @@
+/sessions/*
+!/sessions/.gitkeep
+/uploads/*
+!/uploads/.gitkeep
+!/uploads/.htaccess
+database/*.sqlite
+.env
+

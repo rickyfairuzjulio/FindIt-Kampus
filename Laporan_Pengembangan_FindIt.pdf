@@ -1,0 +1,1152 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 7457 >>
+stream
+0.059 0.090 0.165 rg
+48.00 641.89 499.28 148.00 re f
+0.918 0.345 0.047 rg
+48.00 784.89 499.28 5 re f
+0.984 0.573 0.235 rg
+BT /F2 8.50 Tf 68.00 763.89 Td (LAPORAN PENGEMBANGAN & PENGUJIAN APLIKASI) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 17.00 Tf 68.00 741.89 Td (FindIt: Platform Lost & Found Kampus UIN Walisongo) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 17.00 Tf 68.00 720.89 Td (Semarang) Tj ET
+0.796 0.835 0.882 rg
+BT /F1 9.50 Tf 68.00 695.89 Td (Pengembangan Aplikasi Web Lengkap dari Prototype Menggunakan Pendekatan Vibe Coding & AI Coding) Tj ET
+0.796 0.835 0.882 rg
+BT /F1 9.50 Tf 68.00 682.89 Td (Tools) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.8 w 48.00 533.89 499.28 94.00 re B
+0.278 0.333 0.412 rg
+BT /F2 9.00 Tf 62.00 609.89 Td (Nama Aplikasi:) Tj ET
+0.059 0.090 0.165 rg
+BT /F1 9.00 Tf 193.00 609.89 Td (FindIt - Sistem Lost & Found Kampus UIN Walisongo Semarang) Tj ET
+0.278 0.333 0.412 rg
+BT /F2 9.00 Tf 62.00 593.89 Td (URL Produksi:) Tj ET
+0.059 0.090 0.165 rg
+BT /F1 9.00 Tf 193.00 593.89 Td (http://findit.ifree.page/ \(Hosting Apache + MySQL InfinityFree\)) Tj ET
+0.278 0.333 0.412 rg
+BT /F2 9.00 Tf 62.00 577.89 Td (Teknologi Utama:) Tj ET
+0.059 0.090 0.165 rg
+BT /F1 9.00 Tf 193.00 577.89 Td (PHP 8.x Native, PDO MySQL/SQLite, Tailwind CSS, JavaScript) Tj ET
+0.278 0.333 0.412 rg
+BT /F2 9.00 Tf 62.00 561.89 Td (Pendekatan:) Tj ET
+0.059 0.090 0.165 rg
+BT /F1 9.00 Tf 193.00 561.89 Td (Vibe Coding dengan bantuan AI Coding Tools \(Antigravity\)) Tj ET
+0.278 0.333 0.412 rg
+BT /F2 9.00 Tf 62.00 545.89 Td (Tanggal Laporan:) Tj ET
+0.059 0.090 0.165 rg
+BT /F1 9.00 Tf 193.00 545.89 Td (14 November 2026) Tj ET
+0.918 0.345 0.047 rg
+48.00 508.89 4 16 re f
+0.059 0.090 0.165 rg
+BT /F2 13.00 Tf 59.00 511.89 Td (1. Pendahuluan & Pendekatan Vibe Coding) Tj ET
+0.886 0.910 0.941 RG
+0.7 w 48.00 501.89 m 547.28 501.89 l S
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 487.89 Td (FindIt merupakan aplikasi web Lost & Found yang dirancang khusus untuk melayani civitas akademika UIN) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 474.40 Td (Walisongo Semarang \(Kampus 1, Kampus 2, dan Kampus 3\) dalam melaporkan barang hilang, melaporkan barang) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 460.91 Td (temuan, mengajukan klaim kepemilikan, serta memverifikasi klaim secara terpusat oleh Petugas Satpam.) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 443.42 Td (Pengembangan dilakukan dari prototype awal menjadi aplikasi siap produksi menggunakan pendekatan vibe) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 429.93 Td (coding bersama AI coding tools secara iteratif:) Tj ET
+0.918 0.345 0.047 rg
+52.00 414.44 3.2 3.2 re f
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 412.44 Td (Iterasi 1 - Fondasi & Tampilan: Membangun struktur halaman responsif mobile-first berbasis Tailwind CSS) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 398.94 Td (dan konfigurasi database dual-driver.) Tj ET
+0.918 0.345 0.047 rg
+52.00 385.44 3.2 3.2 re f
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 383.44 Td (Iterasi 2 - Fitur Utama & Alur Kerja: Melengkapi formulir lapor dengan upload multi-foto, pencarian) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 369.94 Td (multi-dimensi, pelacak timeline klaim, prefill otomatis \(?ref=\), serta custom dropdown picker pada form) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 356.44 Td (klaim.) Tj ET
+0.918 0.345 0.047 rg
+52.00 342.94 3.2 3.2 re f
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 340.94 Td (Iterasi 3 - Keamanan & Hak Akses: Mengunci panel petugas dengan requireAdmin\(\), mencegah kebocoran ciri) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 327.44 Td (rahasia \(IDOR\) pada detail klaim, menerapkan token CSRF pada seluruh form aksi, serta proteksi .htaccess.) Tj ET
+0.918 0.345 0.047 rg
+52.00 313.94 3.2 3.2 re f
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 311.94 Td (Iterasi 4 - Penyesuaian Kampus & Deployment: Penyesuaian 19 area lokasi Kampus 1/2/3 UIN Walisongo) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 298.44 Td (Semarang, konfigurasi MySQL \(.env\), serta pengujian langsung pada hosting InfinityFree.) Tj ET
+0.918 0.345 0.047 rg
+48.00 273.94 4 16 re f
+0.059 0.090 0.165 rg
+BT /F2 13.00 Tf 59.00 276.94 Td (2. Tampilan Aplikasi & Struktur Source Code) Tj ET
+0.886 0.910 0.941 RG
+0.7 w 48.00 266.94 m 547.28 266.94 l S
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 252.94 Td (Seluruh antarmuka dibangun responsif dari layar ponsel \(320px+\) hingga desktop dengan komponen) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 239.45 Td (header/footer terpadu, toast notifikasi adaptif, ikon tab custom \(assets/favicon.svg\), serta tata letak) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 225.96 Td (grid yang konsisten.) Tj ET
+0.059 0.090 0.165 rg
+48.00 188.47 499.28 20.00 re f
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 54.00 194.97 Td (Berkas / Path) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 199.00 194.97 Td (Ukuran) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 284.00 194.97 Td (Fungsi Utama dalam Sistem) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 156.47 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 176.47 Td (.env.example) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 156.47 m 193.00 188.47 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 176.47 Td (8 baris \(0.1 KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 156.47 m 278.00 188.47 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 176.47 Td (Template variabel lingkungan koneksi database MySQL & mode) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 164.97 Td (produksi.) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 124.47 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 144.47 Td (.htaccess) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 124.47 m 193.00 156.47 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 144.47 Td (20 baris \(0.5 KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 124.47 m 278.00 156.47 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 144.47 Td (Proteksi server Apache memblokir akses HTTP ke .env, .git, dan) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 132.97 Td (database lokal.) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 92.47 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 112.47 Td (README.md) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 92.47 m 193.00 124.47 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 112.47 Td (54 baris \(4.4 KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 92.47 m 278.00 124.47 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 112.47 Td (Dokumentasi teknis proyek, arsitektur, alur kerja, dan) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 100.97 Td (kredensial uji coba.) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 60.47 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 80.47 Td (admin.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 60.47 m 193.00 92.47 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 80.47 Td (296 baris \(18.9) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 68.97 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 60.47 m 278.00 92.47 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 80.47 Td (Panel Verifikasi & Moderasi Petugas Satpam \(terproteksi) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 68.97 Td (requireAdmin + CSRF\).) Tj ET
+0.5 w 0.886 0.910 0.941 RG 48 38 m 547.28 38 l S
+0.392 0.455 0.545 rg BT /F1 8 Tf 48 26.00 Td (Laporan Pengembangan Aplikasi FindIt - UIN Walisongo Semarang) Tj ET
+0.392 0.455 0.545 rg BT /F2 8 Tf 488 26.00 Td (Halaman 1 dari 4) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 12952 >>
+stream
+0.059 0.090 0.165 rg
+48.00 769.89 499.28 20.00 re f
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 54.00 776.39 Td (Berkas / Path) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 199.00 776.39 Td (Ukuran) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 284.00 776.39 Td (Fungsi Utama dalam Sistem) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 749.39 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 757.89 Td (assets/favicon.svg) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 749.39 m 193.00 769.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 757.89 Td (12 baris \(0.5 KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 749.39 m 278.00 769.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 757.89 Td (Ikon tab browser \(favicon\) vektor bertema logo FindIt.) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 717.39 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 737.39 Td (bantuan.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 717.39 m 193.00 749.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 737.39 Td (410 baris \(26.2) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 725.89 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 717.39 m 278.00 749.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 737.39 Td (Pusat Bantuan, live search FAQ accordion, dan form kirim) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 725.89 Td (pertanyaan.) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 685.39 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 705.39 Td (config/app.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 685.39 m 193.00 717.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 705.39 Td (365 baris \(11.0) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 693.89 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 685.39 m 278.00 717.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 705.39 Td (Konfigurasi aplikasi, session, RBAC \(isAdmin/requireAdmin\),) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 693.89 Td (CSRF, & upload aman.) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 653.39 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 673.39 Td (config/database.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 653.39 m 193.00 685.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 673.39 Td (207 baris \(7.6 KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 653.39 m 278.00 685.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 673.39 Td (Koneksi PDO MySQL/SQLite, loader .env, & inisialisasi 6 tabel) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 661.89 Td (otomatis.) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 632.89 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 641.39 Td (database/schema.sql) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 632.89 m 193.00 653.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 641.39 Td (94 baris \(3.3 KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 632.89 m 278.00 653.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 641.39 Td (Skrip DDL struktur database MySQL lengkap \(6 tabel + index\).) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 600.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 620.89 Td (database/seed.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 600.89 m 193.00 632.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 620.89 Td (359 baris \(19.0) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 609.39 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 600.89 m 278.00 632.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 620.89 Td (Seeder data awal kategori, 19 lokasi UIN Walisongo, pengguna,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 609.39 Td (barang, & klaim.) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 568.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 588.89 Td (detail-klaim.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 568.89 m 193.00 600.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 588.89 Td (435 baris \(27.2) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 577.39 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 568.89 m 278.00 600.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 588.89 Td (Pelacak timeline status klaim, cetak bukti, pembatalan klaim, &) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 577.39 Td (proteksi IDOR.) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 536.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 556.89 Td (detail.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 536.89 m 193.00 568.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 556.89 Td (268 baris \(16.2) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 545.39 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 536.89 m 278.00 568.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 556.89 Td (Detail barang publik, galeri foto, penyembunyian ciri rahasia,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 545.39 Td (& tombol hapus admin.) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 516.39 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 524.89 Td (includes/alerts.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 516.39 m 193.00 536.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 524.89 Td (27 baris \(1.9 KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 516.39 m 278.00 536.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 524.89 Td (Komponen toast notifikasi flash message responsif.) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 495.89 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 504.39 Td (includes/footer.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 495.89 m 193.00 516.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 504.39 Td (93 baris \(6.5 KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 495.89 m 278.00 516.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 504.39 Td (Footer navigasi, kontak pos keamanan, dan penutup dokumen HTML.) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 463.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 483.89 Td (includes/header.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 463.89 m 193.00 495.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 483.89 Td (198 baris \(13.7) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 472.39 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 463.89 m 278.00 495.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 483.89 Td (Header navigasi responsif, menu profil dinamis berdasarkan) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 472.39 Td (peran pengguna.) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 431.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 451.89 Td (index.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 431.89 m 193.00 463.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 451.89 Td (286 baris \(18.2) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 440.39 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 431.89 m 278.00 463.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 451.89 Td (Halaman beranda, hero pencarian cepat, statistik real-time, &) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 440.39 Td (laporan terbaru.) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 399.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 419.89 Td (jelajah.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 399.89 m 193.00 431.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 419.89 Td (347 baris \(19.6) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 408.39 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 399.89 m 278.00 431.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 419.89 Td (Katalog pencarian multi-dimensi \(kata kunci, kategori, Kampus) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 408.39 Td (1/2/3, paginasi\).) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 367.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 387.89 Td (klaim.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 367.89 m 193.00 399.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 387.89 Td (492 baris \(29.1) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 376.39 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 367.89 m 278.00 399.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 387.89 Td (Pusat Klaim: daftar klaim pengguna & form klaim dengan custom) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 376.39 Td (searchable picker.) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 335.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 355.89 Td (lapor.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 335.89 m 193.00 367.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 355.89 Td (433 baris \(27.2) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 344.39 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 335.89 m 278.00 367.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 355.89 Td (Formulir lapor barang hilang/temuan, upload multi-foto, &) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 344.39 Td (auto-prefill parameter ?ref=.) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 303.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 323.89 Td (login.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 303.89 m 193.00 335.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 323.89 Td (199 baris \(11.4) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 312.39 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 303.89 m 278.00 335.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 323.89 Td (Autentikasi login pengguna dengan verifikasi hash Bcrypt.) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 271.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 291.89 Td (logout.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 271.89 m 193.00 303.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 291.89 Td (19 baris \(0.5 KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 271.89 m 278.00 303.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 291.89 Td (Penghentian sesi pengguna dan pembersihan cookie sesi secara) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 280.39 Td (aman.) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 239.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 259.89 Td (register.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 239.89 m 193.00 271.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 259.89 Td (289 baris \(17.8) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 248.39 Td (KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 239.89 m 278.00 271.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 259.89 Td (Registrasi akun civitas akademika \(UIN Walisongo Semarang\).) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 207.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 227.89 Td (uploads/.htaccess) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 193.00 207.89 m 193.00 239.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 199.00 227.89 Td (26 baris \(0.7 KB\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 278.00 207.89 m 278.00 239.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 227.89 Td (Blokir eksekusi script PHP/CGI pada folder uploads/ \(kompatibel) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 284.00 216.39 Td (InfinityFree\).) Tj ET
+0.918 0.345 0.047 rg
+48.00 186.89 4 16 re f
+0.059 0.090 0.165 rg
+BT /F2 13.00 Tf 59.00 189.89 Td (3. Perancangan & Struktur Database) Tj ET
+0.886 0.910 0.941 RG
+0.7 w 48.00 179.89 m 547.28 179.89 l S
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 165.89 Td (Aplikasi menggunakan PDO dengan konfigurasi MySQL produksi melalui file .env \(DB_DRIVER=mysql\) dan dukungan) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 152.40 Td (fallback SQLite \(database/findit.sqlite\). Skema lengkap tersedia pada database/schema.sql dan seeder awal) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 138.91 Td (pada database/seed.php.) Tj ET
+0.059 0.090 0.165 rg
+48.00 101.42 499.28 20.00 re f
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 54.00 107.92 Td (Nama Tabel) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 149.00 107.92 Td (Kolom Kunci & Relasi) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 339.00 107.92 Td (Keterangan Penggunaan Data) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 69.42 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 89.42 Td (users) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 143.00 69.42 m 143.00 101.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 89.42 Td (id \(PK\), email \(UNIQUE\), password \(Bcrypt\),) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 77.92 Td (is_admin \(0/1\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 333.00 69.42 m 333.00 101.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 89.42 Td (Menyimpan akun Mahasiswa/Civitas \(is_admin=0\) dan) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 77.92 Td (Petugas Satpam \(is_admin=1\).) Tj ET
+0.5 w 0.886 0.910 0.941 RG 48 38 m 547.28 38 l S
+0.392 0.455 0.545 rg BT /F1 8 Tf 48 26.00 Td (Laporan Pengembangan Aplikasi FindIt - UIN Walisongo Semarang) Tj ET
+0.392 0.455 0.545 rg BT /F2 8 Tf 488 26.00 Td (Halaman 2 dari 4) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 9701 >>
+stream
+0.059 0.090 0.165 rg
+48.00 769.89 499.28 20.00 re f
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 54.00 776.39 Td (Nama Tabel) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 149.00 776.39 Td (Kolom Kunci & Relasi) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 339.00 776.39 Td (Keterangan Penggunaan Data) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 737.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 757.89 Td (categories) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 143.00 737.89 m 143.00 769.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 757.89 Td (id \(PK\), name, slug, icon) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 333.00 737.89 m 333.00 769.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 757.89 Td (8 kategori barang \(Elektronik, Identitas, Dompet,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 746.39 Td (Kunci, Tas, Pakaian, Alat Tulis, Lain-lain\).) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 705.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 725.89 Td (locations) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 143.00 705.89 m 143.00 737.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 725.89 Td (id \(PK\), name, faculty \(Kampus 1/2/3\),) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 714.39 Td (storage_point) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 333.00 705.89 m 333.00 737.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 725.89 Td (19 titik area resmi UIN Walisongo \(Kampus 1) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 714.39 Td (Jrakah, Kampus 2 & 3 Ngaliyan\).) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 662.39 499.28 43.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 693.89 Td (items) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 143.00 662.39 m 143.00 705.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 693.89 Td (id \(PK\), item_code \(UNIQUE\), type,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 682.39 Td (category_id, secret_features, reporter_id,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 670.89 Td (status) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 333.00 662.39 m 333.00 705.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 693.89 Td (Laporan barang hilang \(#HLG-...\) dan temuan) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 682.39 Td (\(#FND-...\); ciri rahasia dipisah dari tampilan) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 670.89 Td (publik.) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 618.89 499.28 43.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 650.39 Td (claims) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 143.00 618.89 m 143.00 662.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 650.39 Td (id \(PK\), claim_code \(UNIQUE\), item_id,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 638.89 Td (user_id, secret_features, proof_images,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 627.39 Td (status) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 333.00 618.89 m 333.00 662.39 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 650.39 Td (Pengajuan klaim beserta bukti kepemilikan, catatan) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 638.89 Td (petugas, serta timestamp 4 tahap verifikasi.) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 586.89 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 606.89 Td (inquiries) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 143.00 586.89 m 143.00 618.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 606.89 Td (id \(PK\), name, email, topic, message,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 149.00 595.39 Td (created_at) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 333.00 586.89 m 333.00 618.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 606.89 Td (Menyimpan pesan pertanyaan pengguna yang dikirim) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 339.00 595.39 Td (melalui halaman Bantuan \(bantuan.php\).) Tj ET
+0.918 0.345 0.047 rg
+48.00 565.89 4 16 re f
+0.059 0.090 0.165 rg
+BT /F2 13.00 Tf 59.00 568.89 Td (4. Fitur Utama & Proses Pengolahan Data \(CRUD\)) Tj ET
+0.886 0.910 0.941 RG
+0.7 w 48.00 558.89 m 547.28 558.89 l S
+0.918 0.345 0.047 rg
+BT /F2 10.50 Tf 48.00 540.89 Td (4.1 Proses Pengolahan Data per Modul) Tj ET
+0.918 0.345 0.047 rg
+52.00 527.89 3.2 3.2 re f
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 525.89 Td (Create \(Input Data\): Registrasi pengguna dengan validasi duplikasi email & Bcrypt hashing \(register.php\);) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 512.39 Td (pembuatan laporan barang hilang/temuan dengan generator kode unik dan validasi upload MIME jpg/png/webp) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 498.89 Td (maks 5MB \(lapor.php\); pengajuan klaim & upload bukti JPG/PNG/PDF \(klaim.php\); pengiriman pertanyaan) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 485.39 Td (bantuan \(bantuan.php\).) Tj ET
+0.918 0.345 0.047 rg
+52.00 471.89 3.2 3.2 re f
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 469.89 Td (Read & Agregasi: Statistik beranda dinamis \(COUNT laporan, selesai, persentase kembali, jumlah lokasi\);) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 456.39 Td (pencarian kata kunci & filter multi-parameter dengan prepared statement SQL + paginasi \(jelajah.php\);) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 442.89 Td (pengelompokan lokasi berdasarkan Kampus 1, 2, dan 3; pembandingan ciri khusus barang vs pengaju klaim pada) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 429.39 Td (panel petugas \(admin.php\).) Tj ET
+0.918 0.345 0.047 rg
+52.00 415.89 3.2 3.2 re f
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 413.89 Td (Update \(Pembaruan Status\): Petugas mengubah status klaim \(Sedang Diproses, Klaim Disetujui, Klaim Ditolak,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 400.39 Td (Barang Telah Diambil\) dan status laporan \(Dipublikasikan, Selesai, Dibatalkan\) sekaligus mengisi timestamp) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 386.89 Td (timeline \(verified_at, approved_at, completed_at\); pemilik klaim dapat membatalkan klaim aktif) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 373.39 Td (\(cancelled_at\).) Tj ET
+0.918 0.345 0.047 rg
+52.00 359.89 3.2 3.2 re f
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 357.89 Td (Delete \(Moderasi & Kebersihan Aset\): Petugas dapat menghapus laporan barang yang tidak sesuai baik dari) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 344.39 Td (admin.php maupun langsung melalui tombol Hapus Barang di detail.php menggunakan helper) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 330.89 Td (deleteItemAndAssets\(\) yang menghapus baris claims, items, dan file gambar terkait di disk.) Tj ET
+0.918 0.345 0.047 rg
+BT /F2 10.50 Tf 48.00 311.39 Td (4.2 Alur Data Terhubung) Tj ET
+0.973 0.980 0.988 rg
+0.796 0.835 0.882 RG
+0.6 w 48.00 193.39 499.28 103.00 re B
+0.392 0.455 0.545 rg
+BT /F2 8.00 Tf 58.00 283.39 Td (Diagram Alur Data Sistem FindIt \(Laporan -> Klaim -> Verifikasi Petugas\)) Tj ET
+0.118 0.161 0.231 rg
+BT /F3 8.00 Tf 58.00 271.39 Td (1. Pelapor/Penemu -> [lapor.php] -> Validasi + Upload Foto -> Simpan ke [items] \(#FND/#HLG\)) Tj ET
+0.118 0.161 0.231 rg
+BT /F3 8.00 Tf 58.00 260.39 Td (2. Publik/Mahasiswa -> [jelajah.php] & [detail.php] -> Sembunyikan secret_features) Tj ET
+0.118 0.161 0.231 rg
+BT /F3 8.00 Tf 58.00 249.39 Td (- Jika barang hilang -> Klik 'Saya Menemukan Barang Ini!' -> [lapor.php?ref=KODE] \(Auto-prefill\)) Tj ET
+0.118 0.161 0.231 rg
+BT /F3 8.00 Tf 58.00 238.39 Td (- Jika barang temuan -> Klik 'Ajukan Klaim' -> [klaim.php?item_id=ID]) Tj ET
+0.118 0.161 0.231 rg
+BT /F3 8.00 Tf 58.00 227.39 Td (3. Pemilik -> [klaim.php] -> Pilih barang + Isi Ciri Rahasia + Bukti -> Simpan ke [claims]) Tj ET
+0.118 0.161 0.231 rg
+BT /F3 8.00 Tf 58.00 216.39 Td (4. Petugas \(is_admin=1\) -> [admin.php] -> Cocokkan Ciri Rahasia Barang vs Pemohon -> Setujui/Tolak) Tj ET
+0.118 0.161 0.231 rg
+BT /F3 8.00 Tf 58.00 205.39 Td (5. Pemilik -> [detail-klaim.php] -> Pantau Timeline 4 Tahap & Ambil Barang di Pos Satpam) Tj ET
+0.918 0.345 0.047 rg
+48.00 174.39 4 16 re f
+0.059 0.090 0.165 rg
+BT /F2 13.00 Tf 59.00 177.39 Td (5. Hak Akses Pengguna & Validasi Keamanan) Tj ET
+0.886 0.910 0.941 RG
+0.7 w 48.00 167.39 m 547.28 167.39 l S
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 153.39 Td (Sistem memisahkan hak akses ke dalam tiga tingkatan pengguna untuk melindungi data pribadi, ciri khusus) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 139.90 Td (barang, dan kendali moderasi:) Tj ET
+0.059 0.090 0.165 rg
+48.00 102.41 499.28 20.00 re f
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 54.00 108.91 Td (Peran Pengguna) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 159.00 108.91 Td (Hak Akses yang Diizinkan) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 354.00 108.91 Td (Batasan Keamanan \(Proteksi\)) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 58.91 499.28 43.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 90.41 Td (Tamu \(Belum Login\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 153.00 58.91 m 153.00 102.41 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 159.00 90.41 Td (Melihat Beranda, Jelajah, Detail barang) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 159.00 78.91 Td (publik, Bantuan, membuat laporan/klaim) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 159.00 67.41 Td (sementara \(session my_claim_ids\).) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 348.00 58.91 m 348.00 102.41 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 354.00 90.41 Td (Tidak melihat secret_features barang, diblokir) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 354.00 78.91 Td (dari detail-klaim.php orang lain, dialihkan ke) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 354.00 67.41 Td (login.php saat membuka admin.php.) Tj ET
+0.5 w 0.886 0.910 0.941 RG 48 38 m 547.28 38 l S
+0.392 0.455 0.545 rg BT /F1 8 Tf 48 26.00 Td (Laporan Pengembangan Aplikasi FindIt - UIN Walisongo Semarang) Tj ET
+0.392 0.455 0.545 rg BT /F2 8 Tf 488 26.00 Td (Halaman 3 dari 4) Tj ET
+
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 14008 >>
+stream
+0.059 0.090 0.165 rg
+48.00 769.89 499.28 20.00 re f
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 54.00 776.39 Td (Peran Pengguna) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 159.00 776.39 Td (Hak Akses yang Diizinkan) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 354.00 776.39 Td (Batasan Keamanan \(Proteksi\)) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 714.89 499.28 55.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 757.89 Td (Mahasiswa / Pelapor) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 746.39 Td (\(is_admin = 0\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 153.00 714.89 m 153.00 769.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 159.00 757.89 Td (Semua akses tamu + riwayat klaim pribadi) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 159.00 746.39 Td (berdasarkan akun/email di klaim.php &) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 159.00 734.89 Td (detail-klaim.php, pembatalan klaim milik) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 159.00 723.39 Td (sendiri.) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 348.00 714.89 m 348.00 769.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 354.00 757.89 Td (Menu Panel Petugas disembunyikan di header,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 354.00 746.39 Td (akses admin.php ditolak \(redirect ke) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 354.00 734.89 Td (index.php\), tidak melihat tombol Hapus Barang) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 354.00 723.39 Td (di detail.php.) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 659.89 499.28 55.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 702.89 Td (Petugas Satpam) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 691.39 Td (\(is_admin = 1\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 153.00 659.89 m 153.00 714.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 159.00 702.89 Td (Akses penuh Panel Petugas \(admin.php\),) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 159.00 691.39 Td (perbandingan ciri rahasia, persetujuan klaim,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 159.00 679.89 Td (moderasi status & penghapusan laporan di) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 159.00 668.39 Td (detail.php.) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 348.00 659.89 m 348.00 714.89 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 354.00 702.89 Td (Wajib lolos requireAdmin\(\) + token CSRF pada) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 354.00 691.39 Td (seluruh form aksi POST.) Tj ET
+0.918 0.345 0.047 rg
+52.00 649.89 3.2 3.2 re f
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 647.89 Td (Proteksi CSRF: Helper csrfToken\(\), csrfField\(\), dan verifyCsrf\(\) memakai hash_equals\(\) pada admin.php,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 634.39 Td (detail.php, dan detail-klaim.php.) Tj ET
+0.918 0.345 0.047 rg
+52.00 620.89 3.2 3.2 re f
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 618.89 Td (Proteksi Upload & Server: handleUpload\(\) memvalidasi ekstensi dan MIME nyata via finfo \(maks 5MB\). File) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 605.39 Td (uploads/.htaccess memblokir akses/eksekusi script \(.php, .phtml, .phar, .sh\) dan .htaccess root memblokir) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.30 Tf 62.00 591.89 Td (akses langsung ke .env serta file database.) Tj ET
+0.918 0.345 0.047 rg
+48.00 567.39 4 16 re f
+0.059 0.090 0.165 rg
+BT /F2 13.00 Tf 59.00 570.39 Td (6. Validasi dan Hasil Pengujian) Tj ET
+0.886 0.910 0.941 RG
+0.7 w 48.00 560.39 m 547.28 560.39 l S
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 546.39 Td (Pengujian otomatis dijalankan secara langsung terhadap seluruh file sumber dan rute CGI PHP \(php-cgi\) pada) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 532.90 Td (lingkungan pengujian untuk memastikan fungsionalitas, validasi input, hak akses \(RBAC/IDOR\), dan proteksi) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 519.41 Td (CSRF berjalan tanpa galat.) Tj ET
+0.059 0.090 0.165 rg
+48.00 481.92 499.28 20.00 re f
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 54.00 488.42 Td (ID) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 94.00 488.42 Td (Kategori) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 176.00 488.42 Td (Skenario Uji & Keterangan Hasil) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.50 Tf 483.00 488.42 Td (Status) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 461.42 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 469.92 Td (T-01) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 461.42 m 88.00 481.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 469.92 Td (Syntax) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 461.42 m 170.00 481.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 469.92 Td (Pemeriksaan sintaks PHP \(php -l\) seluruh file aplikasi \(17/17 file valid\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 461.42 m 477.00 481.92 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 469.92 Td (PASS \(LULUS\)) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 429.42 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 449.42 Td (T-02) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 429.42 m 88.00 461.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 449.42 Td (Database) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 429.42 m 170.00 461.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 449.42 Td (Struktur 6 tabel & seeder UIN Walisongo \(19 lokasi, kategori, laporan,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 437.92 Td (klaim\) \(6 tabel, 19 lokasi, 8 kategori, 6 barang, 3 klaim\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 429.42 m 477.00 461.42 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 449.42 Td (PASS \(LULUS\)) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 408.92 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 417.42 Td (T-03) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 408.92 m 88.00 429.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 417.42 Td (Tampilan) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 408.92 m 170.00 429.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 417.42 Td (Halaman Beranda \(index.php\) render dengan favicon & statistik) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 408.92 m 477.00 429.42 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 417.42 Td (PASS \(LULUS\)) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 388.42 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 396.92 Td (T-04) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 388.42 m 88.00 408.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 396.92 Td (Fitur Utama) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 388.42 m 170.00 408.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 396.92 Td (Pencarian & filter Kampus 1/2/3 pada jelajah.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 388.42 m 477.00 408.92 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 396.92 Td (PASS \(LULUS\)) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 367.92 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 376.42 Td (T-05) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 367.92 m 88.00 388.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 376.42 Td (Privasi Publik) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 367.92 m 170.00 388.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 376.42 Td (Detail barang \(detail.php\) menyembunyikan ciri khusus rahasia dari publik) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 367.92 m 477.00 388.42 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 376.42 Td (PASS \(LULUS\)) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 347.42 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 355.92 Td (T-06) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 347.42 m 88.00 367.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 355.92 Td (Fitur Utama) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 347.42 m 170.00 367.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 355.92 Td (Auto-prefill form lapor temuan \(lapor.php?ref=HLG-2611-0012\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 347.42 m 477.00 367.92 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 355.92 Td (PASS \(LULUS\)) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 315.42 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 335.42 Td (T-07) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 315.42 m 88.00 347.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 335.42 Td (Tampilan & UI) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 315.42 m 170.00 347.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 335.42 Td (Pusat Klaim \(klaim.php\) memuat custom searchable picker) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 323.92 Td (\(#claim-item-picker\)) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 315.42 m 477.00 347.42 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 335.42 Td (PASS \(LULUS\)) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 294.92 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 303.42 Td (T-08) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 294.92 m 88.00 315.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 303.42 Td (Fitur Utama) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 294.92 m 170.00 315.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 303.42 Td (Halaman Bantuan & FAQ \(bantuan.php\) render normal) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 294.92 m 477.00 315.42 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 303.42 Td (PASS \(LULUS\)) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 274.42 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 282.92 Td (T-09) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 274.42 m 88.00 294.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 282.92 Td (Keamanan UI) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 274.42 m 170.00 294.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 282.92 Td (Login live tanpa tombol demo & Register berdomain UIN Walisongo) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 274.42 m 477.00 294.92 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 282.92 Td (PASS \(LULUS\)) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 253.92 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 262.42 Td (T-10) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 253.92 m 88.00 274.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 262.42 Td (Validasi) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 253.92 m 170.00 274.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 262.42 Td (Validasi form Lapor menolak pengiriman kolom wajib kosong) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 253.92 m 477.00 274.42 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 262.42 Td (PASS \(LULUS\)) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 233.42 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 241.92 Td (T-11) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 233.42 m 88.00 253.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 241.92 Td (Validasi) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 233.42 m 170.00 253.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 241.92 Td (Validasi form Klaim menolak pengajuan tanpa barang / ciri khusus) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 233.42 m 477.00 253.92 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 241.92 Td (PASS \(LULUS\)) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 212.92 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 221.42 Td (T-12) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 212.92 m 88.00 233.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 221.42 Td (Hak Akses) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 212.92 m 170.00 233.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 221.42 Td (Tamu mengakses admin.php diarahkan ke login.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 212.92 m 477.00 233.42 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 221.42 Td (PASS \(LULUS\)) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 192.42 499.28 20.50 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 200.92 Td (T-13) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 192.42 m 88.00 212.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 200.92 Td (Proteksi IDOR) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 192.42 m 170.00 212.92 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 200.92 Td (Tamu mengakses detail-klaim.php?id=1 diblokir/diarahkan ke klaim.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 192.42 m 477.00 212.92 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 200.92 Td (PASS \(LULUS\)) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 160.42 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 180.42 Td (T-14) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 160.42 m 88.00 192.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 180.42 Td (Hak Akses) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 160.42 m 170.00 192.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 180.42 Td (Mahasiswa tidak melihat menu admin, diblokir dari admin.php & tombol) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 168.92 Td (Hapus Barang) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 160.42 m 477.00 192.42 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 180.42 Td (PASS \(LULUS\)) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG
+0.5 w 48.00 128.42 499.28 32.00 re B
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 54.00 148.42 Td (T-15) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 88.00 128.42 m 88.00 160.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 94.00 148.42 Td (Hak Akses & CSRF) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 170.00 128.42 m 170.00 160.42 l S
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 148.42 Td (Petugas dapat mengakses admin.php \(dengan CSRF\), Hapus Barang di) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.20 Tf 176.00 136.92 Td (detail.php, & detail-klaim.php) Tj ET
+0.886 0.910 0.941 RG
+0.5 w 477.00 128.42 m 477.00 160.42 l S
+0.020 0.588 0.412 rg
+BT /F2 8.20 Tf 483.00 148.42 Td (PASS \(LULUS\)) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 116.42 Td (Kesimpulan Pengujian: Sebanyak 15 dari 15 skenario pengujian otomatis \(100%\) dinyatakan PASS \(LULUS\),) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.50 Tf 48.00 102.93 Td (dengan 0 error sintaks PHP dan seluruh batas hak akses serta validasi form berfungsi sesuai rancangan.) Tj ET
+0.5 w 0.886 0.910 0.941 RG 48 38 m 547.28 38 l S
+0.392 0.455 0.545 rg BT /F1 8 Tf 48 26.00 Td (Laporan Pengembangan Aplikasi FindIt - UIN Walisongo Semarang) Tj ET
+0.392 0.455 0.545 rg BT /F2 8 Tf 488 26.00 Td (Halaman 4 dari 4) Tj ET
+
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000135 00000 n 
+0000000232 00000 n 
+0000000334 00000 n 
+0000000429 00000 n 
+0000000581 00000 n 
+0000008090 00000 n 
+0000008242 00000 n 
+0000021247 00000 n 
+0000021401 00000 n 
+0000031155 00000 n 
+0000031309 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+45371
+%%EOF
